@@ -1,1 +1,1 @@
-# Explored Backend Development through MVC pattern 
+# Explored Backend Development that follows MVC pattern 
